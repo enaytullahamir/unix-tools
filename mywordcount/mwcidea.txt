@@ -1,8 +1,0 @@
-get filename from the user and print how many lines in there !!
-
-so first i have to look for something to get for like fgets or scanf (be carefull with that)
-        - to get user input for the conting lines in that file.
-
-now i have to open that file count the line and then close that file and print how may numbers of line are in that file .
-        -fopen or fclose 
-        -
