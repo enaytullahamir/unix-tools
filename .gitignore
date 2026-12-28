@@ -1,0 +1,4 @@
+*.o
+*.out
+mywordcount/mwc
+myversionofcat/mcat
